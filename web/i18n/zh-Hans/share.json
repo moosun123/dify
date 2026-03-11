@@ -44,7 +44,7 @@
   "generation.errorMsg.moreThanMaxLengthLine": "第 {{rowIndex}} 行：{{varName}}值超过最大长度 {{maxLength}}",
   "generation.execution": "运行",
   "generation.executions": "{{num}} 次运行",
-  "generation.field": "",
+  "generation.field": "字段",
   "generation.noData": "AI 会在这里给你惊喜。",
   "generation.queryPlaceholder": "请输入文本内容",
   "generation.queryTitle": "查询内容",
