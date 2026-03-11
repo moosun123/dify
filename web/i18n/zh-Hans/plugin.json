@@ -229,7 +229,7 @@
   "searchTools": "搜索工具...",
   "source.github": "GitHub",
   "source.local": "本地插件",
-  "source.marketplace": "Marketplace",
+  "source.marketplace": "插件市场",
   "task.clearAll": "清除所有",
   "task.errorPlugins": "安装失败的插件",
   "task.installError": "{{errorLength}} 个插件安装失败，点击查看",

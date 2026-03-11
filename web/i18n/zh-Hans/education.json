@@ -24,7 +24,7 @@
   "notice.alreadyGraduated.title": "已毕业？",
   "notice.dateFormat": "YYYY/MM/DD",
   "notice.expired.summary.line1": "您仍可继续使用 Dify，但将无法再领取新的教育优惠券。",
-  "notice.expired.summary.line2": "",
+  "notice.expired.summary.line2": "但是，您将不再有资格领取新的教育优惠券。",
   "notice.expired.title": "您的教育认证已过期",
   "notice.isAboutToExpire.summary": "别担心，这不会影响您当前的订阅。但续订时您将无法继续享受教育优惠，除非重新完成身份验证。",
   "notice.isAboutToExpire.title": "您的教育认证将于 {{date}} 过期",
